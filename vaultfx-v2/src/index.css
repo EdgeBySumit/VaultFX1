@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-vault-dark text-white antialiased selection:bg-vault-purple/30 selection:text-white;
+  }
+  
+  /* Custom Scrollbar for Premium Feel */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-[#121622]; 
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-vault-purple/50 rounded-full hover:bg-vault-purple/80 transition-colors;
+  }
+}

@@ -1,0 +1,6 @@
+Flask
+flask-cors
+supabase
+PyJWT
+cryptography
+python-dotenv
